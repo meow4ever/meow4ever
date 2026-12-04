@@ -116,7 +116,6 @@ I don't publish everything I find. What does get published is clean, documented,
 <div align="center">
 
 <a href="https://discord.com/users/917198328956084264"><img src="https://img.shields.io/badge/Discord-100000?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" /></a>
-<a href="https://t.me/overhaze"><img src="https://img.shields.io/badge/Telegram-100000?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram" /></a>
 <a href="https://github.com/meow4ever"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/>
@@ -125,7 +124,6 @@ I don't publish everything I find. What does get published is clean, documented,
 | Platform | Handle |
 | :------- | :----- |
 | **Discord** | `917198328956084264` |
-| **Telegram** | [`@overhaze`](https://t.me/overhaze) |
 | **GitHub** | [`@meow4ever`](https://github.com/meow4ever) |
 
 <br/>
