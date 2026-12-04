@@ -9,7 +9,11 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:008C45,50:F4F5F0,100:CD212A&height=3&width=100%" alt="" />
+<table><tr>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+</tr></table>
 
 </div>
 
@@ -41,7 +45,11 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:008C45,50:F4F5F0,100:CD212A&height=3&width=100%" alt="" />
+<table><tr>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+</tr></table>
 
 </div>
 
@@ -55,7 +63,11 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:008C45,50:F4F5F0,100:CD212A&height=3&width=100%" alt="" />
+<table><tr>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+</tr></table>
 
 </div>
 
@@ -92,7 +104,11 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:008C45,50:F4F5F0,100:CD212A&height=3&width=100%" alt="" />
+<table><tr>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+</tr></table>
 
 </div>
 
@@ -115,7 +131,11 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:008C45,50:F4F5F0,100:CD212A&height=3&width=100%" alt="" />
+<table><tr>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+</tr></table>
 
 </div>
 
@@ -152,6 +172,10 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:008C45,50:F4F5F0,100:CD212A&height=4&width=100%" alt="" />
+<table><tr>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
+<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
+</tr></table>
 
 </div>
