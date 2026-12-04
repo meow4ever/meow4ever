@@ -9,9 +9,7 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
-<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
 
 </div>
 
@@ -43,9 +41,7 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
-<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
 
 </div>
 
@@ -59,9 +55,7 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
-<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
 
 </div>
 
@@ -98,9 +92,7 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
-<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
 
 </div>
 
@@ -123,9 +115,7 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
-<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
 
 </div>
 
@@ -162,8 +152,6 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
-<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
 
 </div>
