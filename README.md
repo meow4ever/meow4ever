@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9CA3AF,50:FFFFFF,100:9CA3AF&height=3&width=100%" alt="" />
 
 </div>
 
@@ -33,15 +33,15 @@ Status    :  [ ACTIVE ] - Building. Breaking. Documenting.
 
 ## about
 
-I take software apart. Firmware, drivers, protected binaries, whatever ships as a black box â€” I want the symbols, the call graph, and the reason it was written that way.
+I take software apart. Firmware, drivers, protected binaries, whatever ships as a black box Ã¢â‚¬â€ I want the symbols, the call graph, and the reason it was written that way.
 
-Most of what I build lives below the abstraction layer: memory layouts, syscalls, hand-rolled parsers, structures recovered from nothing but a debugger and patience. The rest is tooling â€” GUIs for the things that shouldn't require a terminal, and interfaces that don't get in the way of the work.
+Most of what I build lives below the abstraction layer: memory layouts, syscalls, hand-rolled parsers, structures recovered from nothing but a debugger and patience. The rest is tooling Ã¢â‚¬â€ GUIs for the things that shouldn't require a terminal, and interfaces that don't get in the way of the work.
 
 I don't publish everything I find. What does get published is clean, documented, and reproducible.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9CA3AF,50:FFFFFF,100:9CA3AF&height=3&width=100%" alt="" />
 
 </div>
 
@@ -55,7 +55,7 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9CA3AF,50:FFFFFF,100:9CA3AF&height=3&width=100%" alt="" />
 
 </div>
 
@@ -92,7 +92,7 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9CA3AF,50:FFFFFF,100:9CA3AF&height=3&width=100%" alt="" />
 
 </div>
 
@@ -115,7 +115,7 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9CA3AF,50:FFFFFF,100:9CA3AF&height=3&width=100%" alt="" />
 
 </div>
 
@@ -152,6 +152,6 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E676,50:FFFFFF,100:FF3B30&height=3&width=100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9CA3AF,50:FFFFFF,100:9CA3AF&height=3&width=100%" alt="" />
 
 </div>
