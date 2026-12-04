@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1100&color=00E676&center=true&vCenter=true&width=850&lines=Reverse+Engineer+%26+Systems+Developer;Binary+Analysis+%7C+UEFI+%7C+Native+Code;Turning+Closed+Software+Into+Open+Books;Low-Level+%7C+High-Precision;Made+in+Italy+%F0%9F%87%AE%F0%9F%87%B9" alt="meow4ever - reverse engineer and systems developer" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1100&color=FFFFFF&center=true&vCenter=true&width=850&lines=Reverse+Engineer+%26+Systems+Developer;Binary+Analysis+%7C+UEFI+%7C+Native+Code;Turning+Closed+Software+Into+Open+Books;Low-Level+%7C+High-Precision;Made+in+Italy+%F0%9F%87%AE%F0%9F%87%B9" alt="meow4ever - reverse engineer and systems developer" />
 
 <br/>
 
-![status](https://img.shields.io/badge/status-active-00E676?style=for-the-badge)
-![location](https://img.shields.io/badge/location-Italy-00E676?style=for-the-badge)
+![status](https://img.shields.io/badge/status-active-9CA3AF?style=for-the-badge)
+![location](https://img.shields.io/badge/location-Italy-9CA3AF?style=for-the-badge)
 
 <br/>
 
@@ -100,16 +100,16 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=meow4ever&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E676&icon_color=CD212A&text_color=C9D1D9&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meow4ever&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00E676&text_color=C9D1D9&langs_count=8" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=meow4ever&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=CD212A&text_color=C9D1D9&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meow4ever&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&langs_count=8" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=meow4ever&theme=dark&hide_border=true&background=0D1117&ring=00E676&fire=CD212A&currStreakLabel=00E676&sideLabels=C9D1D9&dates=6E7681" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=meow4ever&theme=dark&hide_border=true&background=0D1117&ring=FFFFFF&fire=CD212A&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=6E7681" alt="Contribution streak" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=meow4ever&bg_color=0D1117&color=00E676&line=CD212A&point=F4F5F0&area=true&hide_border=true" alt="Activity" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=meow4ever&bg_color=0D1117&color=FFFFFF&line=CD212A&point=F4F5F0&area=true&hide_border=true" alt="Activity" width="100%" />
 
 </div>
 
