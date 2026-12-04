@@ -9,11 +9,9 @@
 
 <br/>
 
-<table><tr>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-</tr></table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
 
 </div>
 
@@ -37,19 +35,17 @@ Status    :  [ ACTIVE ] - Building. Breaking. Documenting.
 
 ## about
 
-I take software apart. Firmware, drivers, protected binaries, whatever ships as a black box — I want the symbols, the call graph, and the reason it was written that way.
+I take software apart. Firmware, drivers, protected binaries, whatever ships as a black box â€” I want the symbols, the call graph, and the reason it was written that way.
 
-Most of what I build lives below the abstraction layer: memory layouts, syscalls, hand-rolled parsers, structures recovered from nothing but a debugger and patience. The rest is tooling — GUIs for the things that shouldn't require a terminal, and interfaces that don't get in the way of the work.
+Most of what I build lives below the abstraction layer: memory layouts, syscalls, hand-rolled parsers, structures recovered from nothing but a debugger and patience. The rest is tooling â€” GUIs for the things that shouldn't require a terminal, and interfaces that don't get in the way of the work.
 
 I don't publish everything I find. What does get published is clean, documented, and reproducible.
 
 <div align="center">
 
-<table><tr>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-</tr></table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
 
 </div>
 
@@ -63,11 +59,9 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<table><tr>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-</tr></table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
 
 </div>
 
@@ -104,11 +98,9 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<table><tr>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-</tr></table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
 
 </div>
 
@@ -131,11 +123,9 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <div align="center">
 
-<table><tr>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-</tr></table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
 
 </div>
 
@@ -172,10 +162,8 @@ I don't publish everything I find. What does get published is clean, documented,
 
 <br/>
 
-<table><tr>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-<td align="center" valign="middle"><img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" alt="diamond" /></td>
-<td width="46%" valign="middle"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" alt="" /></td>
-</tr></table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
+<img src="https://img.shields.io/badge/%20-%E2%97%86-00E676?style=for-the-badge" align="middle" alt="diamond" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4F5F0,50:FFFFFF,100:F4F5F0&height=2&width=100%" width="360" align="middle" alt="" />
 
 </div>
